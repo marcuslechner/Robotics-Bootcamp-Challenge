@@ -1,0 +1,49 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# CMake / build
+build/
+sdkconfig
+sdkconfig.old
+*.bin
+*.elf
+*.map
+
+# VSCode
+.vscode/
+.vscode-ipch/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+
+# KiCad backups / caches
+*-backups/
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+*.cache
+*.net
+
+# WaveForms heavy captures (keep lightweight exports)
+waveforms/raw/*
+!waveforms/raw/*.csv
+!waveforms/raw/*.png
+!waveforms/raw/*.json
+
+# Logs
+logs/*/*
+!logs/*/*.csv
+!logs/*/README.md
+
+# Misc
+*.log
+*.swp
+*.swo
+
